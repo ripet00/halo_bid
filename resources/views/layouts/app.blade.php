@@ -4,6 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>halo bid</title>
+    <!-- Favicons & Web App Manifest -->
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('images/logo/logo_h.jpg') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/logo/logo_h.jpg') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('images/logo/logo_h.jpg') }}">
+    <link rel="manifest" href="{{ asset('manifest.webmanifest') }}">
+    <meta name="theme-color" content="#ffffff">
     <style>
         :root{
             --pink-1: #FF7889;
