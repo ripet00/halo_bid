@@ -11,7 +11,7 @@
         </div>
         <div style="width:220px; min-width:160px">
             {{-- use asset('storage/...') and store homepage image at storage/app/public/products/homepage.jpeg --}}
-            <img src="{{ asset('storage/products/homepage.jpeg') }}" alt="halo bid" style="width:100%; border-radius:10px;">
+            <img src="{{ asset('images/products/homepage.jpeg') }}" alt="halo bid" style="width:100%; border-radius:10px;">
         </div>
     </div>
 @endsection

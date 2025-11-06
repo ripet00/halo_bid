@@ -3,7 +3,7 @@
 @section('content')
     <div class="product-detail">
         <div class="product-side product-hero">
-            <img src="{{ asset('storage/' . $product->file_path) }}" alt="{{ $product->nama_produk }}" style="border-radius:10px;">
+            <img src="{{ asset('images/' . $product->file_path) }}" alt="{{ $product->nama_produk }}" style="border-radius:10px;">
         </div>
         <div class="product-info">
             <h2>{{ $product->nama_produk }}</h2>

@@ -22,7 +22,7 @@
                             <tr>
                                 <td data-label="Produk">
                                     <div style="display:flex; gap:10px; align-items:center">
-                                        <img src="{{ asset('storage/' . $item->product->file_path) }}" alt="{{ $item->product->nama_produk }}" style="width:72px; height:56px; object-fit:cover; border-radius:6px">
+                                        <img src="{{ asset('images/' . $item->product->file_path) }}" alt="{{ $item->product->nama_produk }}" style="width:72px; height:56px; object-fit:cover; border-radius:6px">
                                         <div>
                                             <div>{{ $item->product->nama_produk }}</div>
                                         </div>

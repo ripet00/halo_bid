@@ -5,7 +5,7 @@
     <h2 style="color:var(--pink-2); margin-bottom:8px">Kontak</h2>
 
     <div style="display:flex; flex-direction:column; align-items:center; gap:12px">
-        <img src="{{ asset('storage/profile/bidan.jpg') }}" alt="Bidan" style="width:140px; height:140px; object-fit:cover; border-radius:50%; border:4px solid rgba(0,0,0,0.05)">
+    <img src="{{ asset('images/profile/bidan.jpg') }}" alt="Bidan" style="width:140px; height:140px; object-fit:cover; border-radius:50%; border:4px solid rgba(0,0,0,0.05)">
         <div style="font-weight:700; color:#222">JILAN PUTRI ZAHRA</div>
         <p style="color:#555; max-width:600px">Untuk informasi dan konsultasi, silakan menghubungi lewat WhatsApp.</p>
 
