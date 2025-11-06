@@ -12,5 +12,7 @@ class Products extends Model
         'cara_penggunaan',
         'file_name',
         'file_path',
+        'harga',
     ];
 }
+

@@ -1,11 +1,11 @@
 @extends('layouts.app')
 
 @section('content')
-    <div style="display:flex; gap:18px; align-items:flex-start">
-        <div style="flex:1">
-            <img src="{{ asset('storage/' . $product->file_path) }}" alt="{{ $product->nama_produk }}" style="width:100%; border-radius:10px;">
+    <div class="product-detail">
+        <div class="product-side product-hero">
+            <img src="{{ asset('storage/' . $product->file_path) }}" alt="{{ $product->nama_produk }}" style="border-radius:10px;">
         </div>
-        <div style="width:360px">
+        <div class="product-info">
             <h2>{{ $product->nama_produk }}</h2>
             <div class="muted">Rp {{ number_format($product->harga,0,',','.') }}</div>
             <p>{{ $product->deskripsi }}</p>

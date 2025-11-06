@@ -62,14 +62,13 @@ class ProductSeeder extends Seeder
             ],
         ];
 
-        // To avoid duplicate entries when re-running seeders, delete any existing
-        // products that match these file_names then recreate them. This keeps the
-        // products list idempotent for these sample items.
-        $fileNames = array_column($products, 'file_name');
-        Products::whereIn('file_name', $fileNames)->delete();
-
+        // Use updateOrCreate so seeder is idempotent: re-running won't create duplicates.
         foreach ($products as $p) {
-            Products::create($p);
+            // Key by file_name so the same product file replaces the existing record.
+            Products::updateOrCreate(
+                ['file_name' => $p['file_name']],
+                $p
+            );
         }
     }
 }
